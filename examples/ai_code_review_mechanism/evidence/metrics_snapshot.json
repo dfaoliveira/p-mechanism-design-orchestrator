@@ -1,0 +1,16 @@
+{
+  "period": "synthetic-four-week-window",
+  "scope": "fictional-api-and-web-app-repositories",
+  "pull_requests": 84,
+  "agent_assisted_pull_requests": 39,
+  "median_review_hours": 9.5,
+  "p75_review_hours": 31.0,
+  "p75_agent_assisted_review_hours": 37.5,
+  "large_pull_request_threshold_files": 18,
+  "large_agent_assisted_pull_requests": 11,
+  "reviewer_rework_notes": 17,
+  "risk_label_present": 9,
+  "prs_with_slack_context_not_copied_back": 14,
+  "post_merge_follow_up_fixes": 8,
+  "warning": "Synthetic public teaching data only; no real repository, company, or individual is represented."
+}

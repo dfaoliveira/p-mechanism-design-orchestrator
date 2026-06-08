@@ -1,0 +1,36 @@
+{
+  "warning": "Synthetic public teaching data only; no real repository, company, or individual is represented.",
+  "week": "synthetic-week-1",
+  "pull_requests": [
+    {
+      "pr": "PR-1041",
+      "author": "Alex Rivera",
+      "agent_assisted": true,
+      "files_changed": 7,
+      "risk_surface": ["copy", "form validation"],
+      "tests_reported": ["unit"],
+      "review_hours": 6.2,
+      "reviewer_note": "Low-risk label looked accurate after manual diff review."
+    },
+    {
+      "pr": "PR-1047",
+      "author": "Mina Chen",
+      "agent_assisted": true,
+      "files_changed": 31,
+      "risk_surface": ["billing", "service boundary"],
+      "tests_reported": ["generated unit", "snapshot"],
+      "review_hours": 46.0,
+      "reviewer_note": "Reviewer requested architecture rationale and rollback notes before continuing."
+    },
+    {
+      "pr": "PR-1050",
+      "author": "Jordan Lee",
+      "agent_assisted": false,
+      "files_changed": 4,
+      "risk_surface": ["admin UI"],
+      "tests_reported": ["manual QA"],
+      "review_hours": 8.4,
+      "reviewer_note": "Non-agent PR included clearer rationale than several larger generated PRs."
+    }
+  ]
+}

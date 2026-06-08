@@ -1,0 +1,15 @@
+Synthetic public teaching data for the AI-assisted code review mechanism example.
+
+Synthetic reviewer feedback:
+
+Reviewers are not asking for more process on every pull request. They want a small set of signals that tell them when a change needs deeper inspection.
+
+Useful signals mentioned in interviews:
+
+- whether the author used a coding agent
+- whether the generated change was manually edited
+- whether behavior changed across service boundaries
+- whether tests cover the risky path
+- whether the author can explain the reason for the change
+- whether rollback is straightforward
+- whether the PR includes generated code that the author cannot confidently explain

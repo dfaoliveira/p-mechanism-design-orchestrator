@@ -1,0 +1,33 @@
+{
+  "warning": "Synthetic public teaching data only; no real repository, company, or individual is represented.",
+  "week": "synthetic-week-2",
+  "pull_requests": [
+    {
+      "pr": "PR-1062",
+      "agent_assisted": true,
+      "files_changed": 19,
+      "risk_surface": ["data migration", "background job"],
+      "risk_label": "medium",
+      "reviewer_escalated_to": "high",
+      "reason": "Generated migration touched retry behavior and lacked rollback evidence."
+    },
+    {
+      "pr": "PR-1065",
+      "agent_assisted": true,
+      "files_changed": 12,
+      "risk_surface": ["search ranking"],
+      "risk_label": "low",
+      "reviewer_escalated_to": "medium",
+      "reason": "Customer-visible ranking behavior changed but author called it refactor."
+    },
+    {
+      "pr": "PR-1071",
+      "agent_assisted": true,
+      "files_changed": 3,
+      "risk_surface": ["docs"],
+      "risk_label": "low",
+      "reviewer_escalated_to": "none",
+      "reason": "Clear low-risk generated copy edit with author review."
+    }
+  ]
+}

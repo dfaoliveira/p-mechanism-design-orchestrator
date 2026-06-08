@@ -1,0 +1,9 @@
+Subject: Synthetic legal review: customer-facing launch language
+From: Sam <sam@example.com>
+To: launch-owner@example.com
+
+Synthetic public teaching data for the launch readiness mechanism example.
+
+Legal review started late because final copy changed after QA had already completed a pass. The data retention sentence is acceptable if marketing uses the approved version exactly.
+
+Future launches should freeze reviewable customer-facing language before the one-week checkpoint or record copy changes as readiness-impacting.

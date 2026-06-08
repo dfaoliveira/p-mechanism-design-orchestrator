@@ -1,0 +1,13 @@
+Subject: Synthetic proposal for AI-assisted PR review pilot
+From: Taylor Brooks <taylor@example.com>
+To: web-platform@example.com
+
+Synthetic public teaching data for the AI-assisted code review mechanism example.
+
+Team,
+
+We need a review mechanism that makes risk visible without treating agent-assisted output as an individual productivity contest. The proposed pilot should classify review depth by change risk, not by who wrote the code or how much code was generated.
+
+Please avoid author leaderboards. The weekly review should inspect whether the mechanism is working: labels, rework, review friction, and whether high-risk changes received enough evidence before merge.
+
+Taylor

@@ -1,0 +1,9 @@
+Subject: Synthetic feedback on admin setup
+From: Jamie Patel <jamie@northstar-example.com>
+To: support@example.com
+
+Synthetic public teaching data for the product feedback triage mechanism example.
+
+We invited two admins and both asked me whether the setup had actually finished. The page moved us into configuration before we understood what would happen next.
+
+I am not asking for a new feature as much as clearer sequencing. We need to know what has been configured, what remains, and whether the default policy is safe to leave as-is for the first week.

@@ -1,0 +1,14 @@
+{
+  "release_type": "synthetic-major-feature",
+  "planned_launch_date": "example-date",
+  "readiness_items": 24,
+  "items_ready_two_weeks_before_launch": 13,
+  "items_ready_one_week_before_launch": 18,
+  "items_with_named_owner": 17,
+  "late_blockers": 4,
+  "items_with_evidence_link": 11,
+  "green_items_without_evidence": 6,
+  "blockers_older_than_seven_days": 3,
+  "launch_tier": "major-customer-visible",
+  "warning": "Synthetic public teaching data only; no real company, launch, or individual is represented."
+}

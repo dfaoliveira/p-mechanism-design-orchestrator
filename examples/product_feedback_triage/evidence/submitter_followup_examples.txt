@@ -1,0 +1,13 @@
+Synthetic public teaching data for the product feedback triage mechanism example.
+
+Example follow-up to support:
+
+The admin activation theme is accepted for discovery. Your tickets helped clarify that users need setup confidence, not just more configuration options.
+
+Example follow-up to sales:
+
+The audit export request is in "learn more" status. The team needs evidence from at least three accounts outside Harbor Example before committing roadmap capacity.
+
+Example follow-up to customer success:
+
+Advanced role inheritance is deferred as a strategic exception. Please capture direct workflow evidence if another customer raises it.

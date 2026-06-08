@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mechanism-design-orchestrator"
+version = "0.1.0"
+description = "Public teaching implementation of a deterministic control plane for AI-assisted mechanism design."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Example Maintainers"}]
+dependencies = ["pypdf>=4.0"]
+
+[project.scripts]
+mechanism-orchestrator = "mechanism_orchestrator.cli:main"
+
+[tool.setuptools]
+packages = ["mechanism_orchestrator"]

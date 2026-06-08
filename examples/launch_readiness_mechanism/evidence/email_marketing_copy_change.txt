@@ -1,0 +1,9 @@
+Subject: Synthetic copy update after QA
+From: Quinn <quinn@example.com>
+To: qa-lead@example.com
+
+Synthetic public teaching data for the launch readiness mechanism example.
+
+Marketing updated the launch page headline and feature description after QA signoff. The new copy mentions a workflow that was not included in the previous test script.
+
+This may be safe, but QA should confirm the product screen and launch page still match before go/no-go.

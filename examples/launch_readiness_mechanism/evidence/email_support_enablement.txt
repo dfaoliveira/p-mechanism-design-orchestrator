@@ -1,0 +1,9 @@
+Subject: Synthetic support readiness status
+From: Harper <harper@example.com>
+To: launch-owner@example.com
+
+Synthetic public teaching data for the launch readiness mechanism example.
+
+Support enablement is yellow. The doc exists, but the escalation path is still ambiguous for the first 24 hours after launch.
+
+We need final known-issues language by Wednesday. If the launch goes ahead without it, support can monitor manually but will need an owner in engineering for quick triage.

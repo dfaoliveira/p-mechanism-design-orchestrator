@@ -1,0 +1,10 @@
+{
+  "warning": "Synthetic public teaching data only; no real repository, company, or individual is represented.",
+  "period": "synthetic-four-week-window",
+  "reviewers": [
+    {"reviewer": "Reviewer A", "prs_reviewed": 18, "high_risk_prs": 5, "avg_context_requests": 2.1},
+    {"reviewer": "Reviewer B", "prs_reviewed": 15, "high_risk_prs": 2, "avg_context_requests": 1.3},
+    {"reviewer": "Reviewer C", "prs_reviewed": 21, "high_risk_prs": 6, "avg_context_requests": 2.4}
+  ],
+  "mechanism_note": "Reviewer load should be inspected so high-risk review does not concentrate on one person."
+}

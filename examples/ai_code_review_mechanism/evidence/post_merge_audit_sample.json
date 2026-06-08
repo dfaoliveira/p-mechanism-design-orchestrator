@@ -1,0 +1,22 @@
+{
+  "warning": "Synthetic public teaching data only; no real repository, company, or individual is represented.",
+  "sample_size": 12,
+  "period": "synthetic-week-4",
+  "findings": [
+    {
+      "category": "risk_under_labeled",
+      "count": 3,
+      "example": "Service-boundary PR labeled low because file count was small."
+    },
+    {
+      "category": "test_evidence_weak",
+      "count": 4,
+      "example": "Generated tests asserted helper calls but not customer-visible behavior."
+    },
+    {
+      "category": "good_low_risk_path",
+      "count": 5,
+      "example": "Small copy and validation PRs moved quickly with concise notes."
+    }
+  ]
+}

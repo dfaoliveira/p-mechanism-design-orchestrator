@@ -1,0 +1,10 @@
+{
+  "warning": "Synthetic public teaching data only; no real company, launch, or individual is represented.",
+  "dashboard": "major-feature-launch-health",
+  "checks": [
+    {"check": "staging event names", "status": "green", "note": "All expected events present."},
+    {"check": "production event names", "status": "yellow", "note": "One event name mismatch requires manual monitoring."},
+    {"check": "support ticket tag", "status": "green", "note": "Launch tag exists in support sandbox."},
+    {"check": "rollback confirmation metric", "status": "yellow", "note": "Metric lags technical rollback by about 20 minutes."}
+  ]
+}

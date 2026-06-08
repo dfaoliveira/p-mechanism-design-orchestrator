@@ -1,0 +1,10 @@
+{
+  "warning": "Synthetic public teaching data only; no real company, launch, or individual is represented.",
+  "checkpoint": "one-week-before-launch",
+  "blockers": [
+    {"id": "B-101", "domain": "support", "age_days": 14, "owner": "Harper", "status": "green", "evidence": "enablement guide published"},
+    {"id": "B-102", "domain": "legal", "age_days": 11, "owner": "Sam", "status": "green", "evidence": "approved copy attached"},
+    {"id": "B-103", "domain": "analytics", "age_days": 7, "owner": "Lee", "status": "yellow", "evidence": "dashboard validates staging data only"},
+    {"id": "B-105", "domain": "rollback", "age_days": 3, "owner": "Riley", "status": "yellow", "evidence": "rollback criteria drafted but not rehearsed"}
+  ]
+}

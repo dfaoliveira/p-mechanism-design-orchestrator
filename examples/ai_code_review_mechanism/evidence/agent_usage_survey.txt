@@ -1,0 +1,9 @@
+Synthetic public teaching data for the AI-assisted code review mechanism example.
+
+Short pulse survey after two weeks:
+
+- 68 percent of authors said they could explain all generated code before requesting review.
+- 21 percent said they sometimes accepted generated test updates without rewriting them.
+- 74 percent of reviewers wanted a visible agent-use note.
+- 62 percent of reviewers worried that agent-assisted PRs would be judged by speed instead of quality.
+- Free-text theme: "Make the review path clearer, but do not turn this into a productivity leaderboard."

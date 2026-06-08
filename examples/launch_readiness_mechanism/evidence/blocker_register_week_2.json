@@ -1,0 +1,10 @@
+{
+  "warning": "Synthetic public teaching data only; no real company, launch, or individual is represented.",
+  "checkpoint": "two-weeks-before-launch",
+  "blockers": [
+    {"id": "B-101", "domain": "support", "age_days": 9, "owner": "Harper", "status": "yellow", "next_action": "publish escalation guide"},
+    {"id": "B-102", "domain": "legal", "age_days": 6, "owner": "Sam", "status": "yellow", "next_action": "review revised data retention language"},
+    {"id": "B-103", "domain": "analytics", "age_days": 2, "owner": "Lee", "status": "red", "next_action": "validate dashboard event names"},
+    {"id": "B-104", "domain": "marketing", "age_days": 1, "owner": "Quinn", "status": "yellow", "next_action": "freeze copy before QA retest"}
+  ]
+}

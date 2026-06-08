@@ -1,0 +1,23 @@
+{
+  "warning": "Synthetic public teaching data only; no real company, customer, or individual is represented.",
+  "decisions": [
+    {
+      "theme": "admin activation clarity",
+      "disposition": "accept for discovery",
+      "rationale": "Moderate frequency, clear job, low solution complexity.",
+      "revisit_trigger": "Discovery invalidates setup-confidence hypothesis."
+    },
+    {
+      "theme": "audit export",
+      "disposition": "learn more",
+      "rationale": "High enterprise value but clustered evidence.",
+      "revisit_trigger": "Three additional accounts confirm monthly compliance workflow."
+    },
+    {
+      "theme": "advanced role inheritance",
+      "disposition": "defer",
+      "rationale": "High revenue pressure but weak current-user evidence.",
+      "revisit_trigger": "Two customers describe active workflow and urgency."
+    }
+  ]
+}

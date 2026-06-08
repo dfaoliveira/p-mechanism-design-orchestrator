@@ -1,0 +1,13 @@
+{
+  "period": "synthetic-quarter",
+  "feedback_items": 128,
+  "items_with_customer_segment": 71,
+  "items_with_clear_job_to_be_done": 42,
+  "items_linked_to_existing_roadmap_theme": 38,
+  "decisions_revisited_after_new_evidence": 7,
+  "items_with_source_link": 83,
+  "sales_notes_without_user_quote": 19,
+  "support_ticket_clusters": 11,
+  "themes_rejected_without_recorded_rationale": 14,
+  "warning": "Synthetic public teaching data only; no real company, customer, or individual is represented."
+}

@@ -1,0 +1,13 @@
+Synthetic public teaching data for the launch readiness mechanism example.
+
+Synthetic readiness gaps:
+
+- support enablement was not ready until two days before launch
+- one customer-facing risk had no owner
+- rollback criteria were implicit
+- marketing copy changed after QA completed
+- legal review was requested late
+- a late analytics change invalidated part of the launch dashboard
+- the launch owner learned about a support escalation path in Slack instead of the readiness record
+
+The team wants earlier visibility without adding heavyweight stage gates to every minor release.

@@ -1,0 +1,9 @@
+{
+  "warning": "Synthetic public teaching data only; no real company, customer, or individual is represented.",
+  "themes": [
+    {"theme": "admin activation clarity", "independent_accounts": 14, "channels": ["support", "interview", "customer_success"], "decision_status": "accepted_for_discovery"},
+    {"theme": "audit export", "independent_accounts": 5, "channels": ["support", "sales", "email"], "decision_status": "learn_more"},
+    {"theme": "advanced role inheritance", "independent_accounts": 1, "channels": ["sales"], "decision_status": "strategic_exception_deferred"}
+  ],
+  "mechanism_note": "Theme counts should distinguish independent accounts from repeated notes about the same customer."
+}

@@ -1,0 +1,19 @@
+{
+  "warning": "Synthetic public teaching data only; no real repository, company, or individual is represented.",
+  "exceptions": [
+    {
+      "date": "2026-04-11",
+      "pr": "PR-1077",
+      "exception": "Merged with one code owner unavailable",
+      "risk_label": "medium",
+      "mitigation": "Tech lead reviewed rollback notes."
+    },
+    {
+      "date": "2026-04-18",
+      "pr": "PR-1093",
+      "exception": "Generated refactor split after initial review",
+      "risk_label": "high",
+      "mitigation": "Reviewer requested separate behavior change PR."
+    }
+  ]
+}

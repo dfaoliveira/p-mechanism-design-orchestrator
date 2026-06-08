@@ -1,0 +1,9 @@
+Subject: Synthetic request: audit export by actor
+From: Morgan Ellis <morgan@harbor-example.com>
+To: customer-success@example.com
+
+Synthetic public teaching data for the product feedback triage mechanism example.
+
+Our compliance reviewer needs a monthly export of admin setting changes grouped by actor. The current screen shows enough for a one-off lookup but not enough for a monthly review packet.
+
+This is not urgent for day-to-day use, but it will come up before renewal. We would accept CSV export before a deeper reporting surface.
