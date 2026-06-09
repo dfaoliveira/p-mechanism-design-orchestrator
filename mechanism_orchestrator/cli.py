@@ -22,12 +22,10 @@ def build_parser() -> ArgumentParser:
     run.add_argument("problem_path", type=Path, help="Path to a problem statement markdown file.")
     run.add_argument("--evidence", required=True, type=Path, help="Folder containing evidence files.")
     run.add_argument("--runs-dir", default=DEFAULT_RUNS_DIR, type=Path, help="Where run artifacts should be stored.")
-    run.add_argument("--mock", action="store_true", help="Use deterministic mock outputs instead of Codex CLI.")
 
     resume = subparsers.add_parser("resume", help="Resume a run after approving its pending gate file.")
     resume.add_argument("run_id", help="Run id printed by the run command.")
     resume.add_argument("--runs-dir", default=DEFAULT_RUNS_DIR, type=Path, help="Where run artifacts are stored.")
-    resume.add_argument("--mock", action="store_true", help="Use deterministic mock outputs even if the run was not created in mock mode.")
 
     stat = subparsers.add_parser("status", help="Show run status metadata.")
     stat.add_argument("run_id", help="Run id.")
@@ -69,13 +67,12 @@ def command_run(args: Namespace) -> dict:
             problem_path=args.problem_path,
             evidence_dir=args.evidence,
             runs_dir=args.runs_dir,
-            mock=args.mock,
         )
     )
 
 
 def command_resume(args: Namespace) -> dict:
-    return resume_run(ResumeConfig(run_id=args.run_id, runs_dir=args.runs_dir, mock=args.mock))
+    return resume_run(ResumeConfig(run_id=args.run_id, runs_dir=args.runs_dir))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "current_mechanism": {
+      "type": "string"
+    },
+    "decision_rights": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "desired_mechanism": {
+      "type": "string"
+    },
+    "failure_modes": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "gaming_vectors": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "incentives": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "current_mechanism",
+    "desired_mechanism",
+    "decision_rights",
+    "incentives",
+    "failure_modes",
+    "gaming_vectors"
+  ],
+  "title": "MechanismMap",
+  "type": "object"
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "options": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "adoption_cost": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "option_id": {
+            "type": "string"
+          },
+          "risks": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "tradeoffs": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "option_id",
+          "name",
+          "description",
+          "tradeoffs",
+          "adoption_cost",
+          "risks"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "recommended_option_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "options",
+    "recommended_option_id",
+    "rationale"
+  ],
+  "title": "OptionsTradeoffs",
+  "type": "object"
+}

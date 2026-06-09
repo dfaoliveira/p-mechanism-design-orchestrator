@@ -1,0 +1,236 @@
+{
+  "documents": [
+    {
+      "char_count": 638,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "analytics_dashboard_validation.json",
+      "path": "analytics_dashboard_validation.json",
+      "sha256": "baecc29ae5c411b616c8824b57efc8e0a8aa96e97f45c0da1f6cfa92053483cd",
+      "size_bytes": 631,
+      "source_id": "S001"
+    },
+    {
+      "char_count": 762,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "blocker_register_week_1.json",
+      "path": "blocker_register_week_1.json",
+      "sha256": "29a7a1bb7b5af82491cd210990d76cff552645aa07a5d817a34ee740df75016a",
+      "size_bytes": 743,
+      "source_id": "S002"
+    },
+    {
+      "char_count": 765,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "blocker_register_week_2.json",
+      "path": "blocker_register_week_2.json",
+      "sha256": "7dc0b7732b8ad3550611e5c6bc2642ebccc120c6b058486fccc1dd840a148ef5",
+      "size_bytes": 746,
+      "source_id": "S003"
+    },
+    {
+      "char_count": 533,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "customer_advisory_note.md",
+      "path": "customer_advisory_note.md",
+      "sha256": "0976ffca7fb659aefefa42e1d4f70b67dcbfd166f3935caff35189f4ed12b99d",
+      "size_bytes": 534,
+      "source_id": "S004"
+    },
+    {
+      "char_count": 525,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "email_legal_review.txt",
+      "path": "email_legal_review.txt",
+      "sha256": "c1c81f9810373198ce7206bf6b7e8ffdbc352187b180cfd4540d77e70d50ba28",
+      "size_bytes": 526,
+      "source_id": "S005"
+    },
+    {
+      "char_count": 446,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "email_marketing_copy_change.txt",
+      "path": "email_marketing_copy_change.txt",
+      "sha256": "ab04a39769d0e87632e00b0d68975af6919436ce69444c5ac6054eee2579be4a",
+      "size_bytes": 447,
+      "source_id": "S006"
+    },
+    {
+      "char_count": 482,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "email_support_enablement.txt",
+      "path": "email_support_enablement.txt",
+      "sha256": "93555e2ca0267466cfd2f748ce9b0e889b0fc5c25155c24d0d5381978d9f15b6",
+      "size_bytes": 483,
+      "source_id": "S007"
+    },
+    {
+      "char_count": 489,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "exception_request_minor_launch_path.md",
+      "path": "exception_request_minor_launch_path.md",
+      "sha256": "98232046f3a799d60ffea0f0b92cb90576fd665e6f3f1217a6948fd4e1e7112b",
+      "size_bytes": 490,
+      "source_id": "S008"
+    },
+    {
+      "char_count": 546,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "go_no_go_decision_record.md",
+      "path": "go_no_go_decision_record.md",
+      "sha256": "55bd76662737dfb84de3cdd4c7fed7eec31dd888baaf137539c836e7ed4bd740",
+      "size_bytes": 547,
+      "source_id": "S009"
+    },
+    {
+      "char_count": 611,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "launch_tier_rubric_draft.md",
+      "path": "launch_tier_rubric_draft.md",
+      "sha256": "42f32198ec91f879edab97516d026c8ecb5ec8268a565362b1e50328c58988e5",
+      "size_bytes": 612,
+      "source_id": "S010"
+    },
+    {
+      "char_count": 621,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "post_launch_retro_notes.md",
+      "path": "post_launch_retro_notes.md",
+      "sha256": "c4c9590381f70134be63a858e5a877e06130e146c6aad8f7a70199986f33a5ea",
+      "size_bytes": 622,
+      "source_id": "S011"
+    },
+    {
+      "char_count": 520,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "product_launch_brief.md",
+      "path": "product_launch_brief.md",
+      "sha256": "b119bc3889aa9adc9bdec90854d6bd0dd27c4eaa2bb019f3e9a598b7b8c46763",
+      "size_bytes": 521,
+      "source_id": "S012"
+    },
+    {
+      "char_count": 483,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "qa_open_defects.md",
+      "path": "qa_open_defects.md",
+      "sha256": "da1094e46d21743b4ac681c28b48426d6ef1399170fb5d51d98c5988653d3e15",
+      "size_bytes": 484,
+      "source_id": "S013"
+    },
+    {
+      "char_count": 552,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "readiness_checkpoint_meeting_notes.md",
+      "path": "readiness_checkpoint_meeting_notes.md",
+      "sha256": "a51e0d2840975861ff5186319c09fc4b33287929511c1f897166efbbe1807bcd",
+      "size_bytes": 553,
+      "source_id": "S014"
+    },
+    {
+      "char_count": 583,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "readiness_gaps.txt",
+      "path": "readiness_gaps.txt",
+      "sha256": "03ea6d004c7954e43cd4d719be519fed9a9f8e0c8175f19a57a0f1b39a8ea240",
+      "size_bytes": 584,
+      "source_id": "S015"
+    },
+    {
+      "char_count": 655,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "readiness_owner_matrix.md",
+      "path": "readiness_owner_matrix.md",
+      "sha256": "17d106d479e6738706c5d0f6b00e95af5acc34b71e0147293db2ad4963909d5d",
+      "size_bytes": 656,
+      "source_id": "S016"
+    },
+    {
+      "char_count": 505,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "release_snapshot.json",
+      "path": "release_snapshot.json",
+      "sha256": "2d56e071d6a748d29bb1b63b5fc1f432dd033852139c0845d6f87bf08a305f23",
+      "size_bytes": 518,
+      "source_id": "S017"
+    },
+    {
+      "char_count": 512,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "rollback_drill_notes.md",
+      "path": "rollback_drill_notes.md",
+      "sha256": "81e7730adb18c81006835caaa5fa8ae05579bc27014d81fa9fdd62b86ae9925f",
+      "size_bytes": 513,
+      "source_id": "S018"
+    },
+    {
+      "char_count": 597,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "slack_go_no_go_thread.md",
+      "path": "slack_go_no_go_thread.md",
+      "sha256": "e63f46d7458006c8e2bb07b3f6aed1e24a31d3cb4e52018e3c065a6e2999f166",
+      "size_bytes": 598,
+      "source_id": "S019"
+    },
+    {
+      "char_count": 634,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "slack_launch_channel_week_4.md",
+      "path": "slack_launch_channel_week_4.md",
+      "sha256": "d81488f3210d1fa041bd3cfbe538fa8fa9d40fa8c8bea0df555eda3a7e39b084",
+      "size_bytes": 635,
+      "source_id": "S020"
+    },
+    {
+      "char_count": 504,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "support_runbook_excerpt.md",
+      "path": "support_runbook_excerpt.md",
+      "sha256": "f41ad7d00640ccb8d4748ebc94a7293c2fd6346199be0612263d786109c4bd86",
+      "size_bytes": 505,
+      "source_id": "S021"
+    }
+  ],
+  "errors": []
+}

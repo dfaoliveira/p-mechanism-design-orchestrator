@@ -33,12 +33,12 @@ Evidence folders can contain:
 
 PDF extraction uses `pypdf` when available. The fallback extractor is only meant for simple/synthetic examples and should not be used for high-stakes evidence.
 
-## Run In Mock Mode
+## Run With Codex
 
-Mock mode uses deterministic fixture-like outputs and does not call an LLM:
+The orchestrator calls Codex CLI for each schema-constrained JSON stage. Install and authenticate Codex before running the examples:
 
 ```bash
-python3 -m mechanism_orchestrator.cli run examples/ai_code_review_mechanism/problem.md   --evidence examples/ai_code_review_mechanism/evidence   --mock
+python3 -m mechanism_orchestrator.cli run examples/ai_code_review_mechanism/problem.md   --evidence examples/ai_code_review_mechanism/evidence
 ```
 
 The run pauses at Gate 1. Open the printed gate file, set `status: approved`, fill the required rubric scores, then resume:
@@ -49,9 +49,7 @@ python3 -m mechanism_orchestrator.cli resume <run_id>
 
 Repeat for Gate 2 and Gate 3.
 
-## Run With Codex
-
-Without `--mock`, the orchestrator calls Codex CLI for schema-constrained JSON stages:
+You can run any bundled example the same way:
 
 ```bash
 python3 -m mechanism_orchestrator.cli run examples/launch_readiness_mechanism/problem.md   --evidence examples/launch_readiness_mechanism/evidence
@@ -68,6 +66,8 @@ The Codex adapter lives in `mechanism_orchestrator/llm.py`. To use another model
 5. Anti-gaming / bureaucracy-creep red team -> Gate 2
 6. Blueprint and handoff bundle -> Gate 3
 
+See `docs/orchestrator-high-level-flow.svg` for a rendered high-level diagram of the main orchestrator steps. The Mermaid source is in `docs/orchestrator-high-level-flow.mmd`.
+
 ## Examples
 
 - `examples/ai_code_review_mechanism/`: synthetic pull request datasets, review Slack threads, rework tickets, reviewer interviews, audit samples, and review-policy notes.
@@ -75,3 +75,5 @@ The Codex adapter lives in `mechanism_orchestrator/llm.py`. To use another model
 - `examples/launch_readiness_mechanism/`: synthetic readiness snapshots, owner matrices, blocker registers, launch Slack threads, legal/support/marketing emails, QA defects, rollback notes, and launch retros.
 
 The evidence packs are intentionally larger than minimal examples so the orchestrator has enough material to produce non-trivial evidence cards, risk reviews, and blueprints.
+
+The `runs/` folder contains completed Codex-backed sample runs for the three bundled examples. Each run includes phase JSON, human gate files, raw `.llm-output/` JSON, emitted schemas, and the final handoff bundle.

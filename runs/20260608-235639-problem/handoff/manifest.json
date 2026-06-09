@@ -1,0 +1,12 @@
+{
+  "artifact_count": 8,
+  "blueprint_title": "Phased Risk-Proportional PR Review Mechanism",
+  "claim_count": 15,
+  "handoff_files": [
+    "artifact_inventory.md",
+    "blueprint.md",
+    "claim_source_appendix.md",
+    "open_risks.md"
+  ],
+  "risk_count": 13
+}

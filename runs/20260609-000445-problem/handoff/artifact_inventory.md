@@ -1,0 +1,37 @@
+# Artifact Inventory
+
+- **Feedback intake record**
+  - Purpose: Capture every material feedback item within two business days while keeping frontline burden low.
+  - Owner: Submitter creates; PM triage owner maintains required-field quality
+  - Required fields: intake_id, submission_date, submitter, source_channel, account_identifier_or_anonymized_group, customer_segment, customer_job_to_be_done_or_job_guess, verbatim_evidence_or_permitted_summary, business_impact, urgency, frequency_signal, confidence_level, consent_or_visibility_note, source_link_where_permitted, revenue_pressure_flag, materiality_lane
+  - Update cadence: Created within two business days of trigger; weak evidence accepted but labeled; non-material observations batched monthly.
+- **Theme register**
+  - Purpose: Group related feedback into durable themes and separate breadth from raw volume.
+  - Owner: PM triage owner
+  - Required fields: theme_id, theme_name, problem_statement, linked_intake_ids, independent_account_count, total_note_count, clustered_account_ratio, channel_mix, affected_segments, source_quality_score, job_clarity_score, frequency_score, segment_fit_score, strategy_fit_score, urgency_rating, revenue_pressure_rating, solution_complexity_note, current_disposition, theme_owner, next_review_date, duplicate_account_notes
+  - Update cadence: Updated during weekly triage and audited monthly.
+- **Decision log**
+  - Purpose: Make product judgment inspectable and prevent relitigation after meetings.
+  - Owner: Accountable PM
+  - Required fields: decision_id, theme_id, decision_date, disposition, accountable_pm, evidence_summary, score_components, judgment_rationale, known_trade_offs, independent_account_count, clustered_account_ratio, leadership_exception_flag, exception_owner_if_any, follow_up_text, revisit_trigger, new_evidence_validator, expiration_or_archive_date, links_to_permitted_sources
+  - Update cadence: Required before any disposition is considered final; hygiene checked monthly.
+- **Strategic exception docket**
+  - Purpose: Expose cases where deal value, renewal timing, or named-account pressure may override weaker evidence.
+  - Owner: Leadership reviewer with PM triage owner
+  - Required fields: exception_id, theme_id, commercial_pressure_summary, current_user_evidence_status, reason_normal_evidence_lane_is_insufficient, leadership_decision, accountable_owner, expected_learning, expiration_date, audit_outcome, revisit_or_close_condition
+  - Update cadence: Created when an exception is requested; reviewed before roadmap planning and at least quarterly.
+- **Weekly triage agenda**
+  - Purpose: Timebox recurring review and prevent meetings from becoming open-ended lobbying sessions.
+  - Owner: PM triage owner
+  - Required fields: new_material_intake_count, below_threshold_batch_count, themes_needing_disposition, themes_needing_dedupe, exceptions_requested, decisions_missing_follow_up, stale_themes_due_for_review, capacity_limit_for_session
+  - Update cadence: Prepared before weekly triage.
+- **Submitter follow-up message**
+  - Purpose: Close the loop with support, sales, CS, research, or interview submitters without requiring them to attend every review.
+  - Owner: Theme owner or PM triage owner
+  - Required fields: recipient, theme_or_intake_id, status, rationale_summary, evidence_used, evidence_needed_next, revisit_trigger, visibility_safe_summary, owner, send_date
+  - Update cadence: Sent within two business days after disposition.
+- **Mechanism health dashboard**
+  - Purpose: Inspect adoption, evidence quality, gaming risk, and decision durability.
+  - Owner: Product operations or PM triage owner
+  - Required fields: intake_completeness_rate, clear_job_rate, source_link_coverage, segment_coverage, independent_accounts_per_theme, clustered_account_ratio, rationale_gap_rate, follow_up_latency, unsupported_sales_note_rate, exception_rate, reopened_without_trigger_rate, submitter_participation, triage_timebox_overrun_rate
+  - Update cadence: Updated weekly where automated; reviewed monthly for hygiene and quarterly for calibration.

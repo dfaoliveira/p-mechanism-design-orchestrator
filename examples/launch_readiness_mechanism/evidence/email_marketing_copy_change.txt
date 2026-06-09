@@ -1,6 +1,6 @@
 Subject: Synthetic copy update after QA
-From: Quinn <quinn@example.com>
-To: qa-lead@example.com
+From: Quinn <synthetic-marketing-owner>
+To: qa-lead
 
 Synthetic public teaching data for the launch readiness mechanism example.
 

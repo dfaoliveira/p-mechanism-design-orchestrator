@@ -1,6 +1,6 @@
 Subject: Synthetic support readiness status
-From: Harper <harper@example.com>
-To: launch-owner@example.com
+From: Harper <synthetic-support-lead>
+To: launch-owner
 
 Synthetic public teaching data for the launch readiness mechanism example.
 

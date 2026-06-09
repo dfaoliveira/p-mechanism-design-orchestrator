@@ -1,6 +1,6 @@
 Subject: Synthetic request: audit export by actor
-From: Morgan Ellis <morgan@harbor-example.com>
-To: customer-success@example.com
+From: Morgan Ellis <synthetic-customer-contact>
+To: customer-success
 
 Synthetic public teaching data for the product feedback triage mechanism example.
 

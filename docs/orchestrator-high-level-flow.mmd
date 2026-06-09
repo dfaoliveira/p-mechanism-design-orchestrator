@@ -1,0 +1,43 @@
+flowchart TD
+    Start([Start run])
+    Inputs[Problem statement and evidence folder]
+    Evidence[Load and normalize evidence]
+    Intake[AI intake and framing]
+    Gate1{Human Gate 1\nFraming approved?}
+    Middle[AI evidence synthesis,\nmechanism map,\noptions,\nand red-team review]
+    Gate2{Human Gate 2\nEvidence, options,\nand risks approved?}
+    Blueprint[AI blueprint generation]
+    Handoff[Write handoff bundle:\nblueprint, risks,\nclaim-source appendix,\nand artifact inventory]
+    Gate3{Human Gate 3\nBlueprint and handoff approved?}
+    Complete([Run complete])
+    Revise[Record requested changes]
+    Rejected([Run rejected])
+
+    Start --> Inputs
+    Inputs --> Evidence
+    Evidence --> Intake
+    Intake --> Gate1
+    Gate1 -->|Approved| Middle
+    Gate1 -->|Revise| Revise
+    Gate1 -->|Rejected| Rejected
+    Middle --> Gate2
+    Gate2 -->|Approved| Blueprint
+    Gate2 -->|Revise| Revise
+    Gate2 -->|Rejected| Rejected
+    Blueprint --> Handoff
+    Handoff --> Gate3
+    Gate3 -->|Approved| Complete
+    Gate3 -->|Revise| Revise
+    Gate3 -->|Rejected| Rejected
+
+    classDef ai fill:#e7f0ff,stroke:#3367d6,color:#111827
+    classDef gate fill:#fff3cd,stroke:#b7791f,color:#111827
+    classDef artifact fill:#e8f5e9,stroke:#2e7d32,color:#111827
+    classDef terminal fill:#f3f4f6,stroke:#6b7280,color:#111827
+    classDef stop fill:#fdecea,stroke:#c62828,color:#111827
+
+    class Intake,Middle,Blueprint ai
+    class Gate1,Gate2,Gate3 gate
+    class Evidence,Handoff artifact
+    class Start,Complete terminal
+    class Revise,Rejected stop

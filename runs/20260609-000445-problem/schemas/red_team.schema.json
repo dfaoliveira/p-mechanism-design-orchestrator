@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "bureaucracy_risks": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "gaming_risks": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "mitigations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "residual_risks": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "send_back": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "gaming_risks",
+    "bureaucracy_risks",
+    "mitigations",
+    "residual_risks",
+    "send_back"
+  ],
+  "title": "RedTeamReview",
+  "type": "object"
+}

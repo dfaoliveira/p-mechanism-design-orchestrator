@@ -1,0 +1,12 @@
+{
+  "artifact_count": 7,
+  "blueprint_title": "Product Feedback Evidence Ledger and Weekly Triage Mechanism",
+  "claim_count": 10,
+  "handoff_files": [
+    "artifact_inventory.md",
+    "blueprint.md",
+    "claim_source_appendix.md",
+    "open_risks.md"
+  ],
+  "risk_count": 7
+}

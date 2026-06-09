@@ -1,0 +1,339 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "anti_gaming_controls": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "control": {
+            "type": "string"
+          },
+          "inspection_method": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "risk": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "risk",
+          "control",
+          "owner",
+          "inspection_method"
+        ],
+        "type": "object"
+      },
+      "minItems": 5,
+      "type": "array"
+    },
+    "artifact_specs": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "artifact": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "required_fields": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 3,
+            "type": "array"
+          },
+          "update_cadence": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "artifact",
+          "purpose",
+          "owner",
+          "required_fields",
+          "update_cadence"
+        ],
+        "type": "object"
+      },
+      "minItems": 4,
+      "type": "array"
+    },
+    "artifacts": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "chosen_mechanism": {
+      "type": "string"
+    },
+    "claims": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "claim_id": {
+            "type": "string"
+          },
+          "source_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "claim_id",
+          "claim",
+          "source_ids"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "inspection_plan": {
+      "type": "string"
+    },
+    "metric_definitions": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "definition": {
+            "type": "string"
+          },
+          "gaming_risk": {
+            "type": "string"
+          },
+          "inspection_cadence": {
+            "type": "string"
+          },
+          "metric": {
+            "type": "string"
+          },
+          "target_signal": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "metric",
+          "definition",
+          "target_signal",
+          "gaming_risk",
+          "inspection_cadence"
+        ],
+        "type": "object"
+      },
+      "minItems": 5,
+      "type": "array"
+    },
+    "operating_cadence": {
+      "type": "string"
+    },
+    "owners": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "revision_plan": {
+      "type": "string"
+    },
+    "revision_rules": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "record_to_update": {
+            "type": "string"
+          },
+          "review_owner": {
+            "type": "string"
+          },
+          "trigger": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "trigger",
+          "review_owner",
+          "action",
+          "record_to_update"
+        ],
+        "type": "object"
+      },
+      "minItems": 4,
+      "type": "array"
+    },
+    "risks": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "roles": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "decision_rights": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "responsibilities": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 2,
+            "type": "array"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "role",
+          "responsibilities",
+          "decision_rights"
+        ],
+        "type": "object"
+      },
+      "minItems": 4,
+      "type": "array"
+    },
+    "rollout_plan": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "actions": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 2,
+            "type": "array"
+          },
+          "duration": {
+            "type": "string"
+          },
+          "exit_criteria": {
+            "type": "string"
+          },
+          "phase": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "phase",
+          "duration",
+          "actions",
+          "exit_criteria"
+        ],
+        "type": "object"
+      },
+      "minItems": 3,
+      "type": "array"
+    },
+    "success_metrics": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "title": {
+      "type": "string"
+    },
+    "trigger_conditions": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 4,
+      "type": "array"
+    },
+    "workflow_steps": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "evidence_used": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "exit_criteria": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "output": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "step_id": {
+            "type": "string"
+          },
+          "trigger": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "step_id",
+          "name",
+          "trigger",
+          "owner",
+          "action",
+          "output",
+          "evidence_used",
+          "exit_criteria"
+        ],
+        "type": "object"
+      },
+      "minItems": 6,
+      "type": "array"
+    }
+  },
+  "required": [
+    "title",
+    "purpose",
+    "chosen_mechanism",
+    "operating_cadence",
+    "owners",
+    "artifacts",
+    "success_metrics",
+    "trigger_conditions",
+    "workflow_steps",
+    "roles",
+    "artifact_specs",
+    "metric_definitions",
+    "anti_gaming_controls",
+    "rollout_plan",
+    "inspection_plan",
+    "revision_plan",
+    "revision_rules",
+    "claims",
+    "risks"
+  ],
+  "title": "MechanismBlueprint",
+  "type": "object"
+}

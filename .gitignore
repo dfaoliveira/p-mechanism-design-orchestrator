@@ -1,7 +1,10 @@
-runs/
 .llm-output/
 schemas/
+!runs/**/.llm-output/
+!runs/**/.llm-output/**
+!runs/**/schemas/
+!runs/**/schemas/**
 __pycache__/
 *.pyc
 .pytest_cache/
-
+.DS_Store

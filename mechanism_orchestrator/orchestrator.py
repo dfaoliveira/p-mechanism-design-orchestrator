@@ -9,7 +9,7 @@ import re
 
 from .evidence import EvidenceDocument, load_evidence_folder, write_evidence_artifacts
 from .gates import GateStatus, parse_gate_file, render_gate_file
-from .llm import CodexLLMRunner, MockLLMRunner
+from .llm import CodexLLMRunner
 from .render import render_gate_body, write_handoff
 
 
@@ -18,14 +18,12 @@ class RunConfig:
     problem_path: Path
     evidence_dir: Path
     runs_dir: Path
-    mock: bool = False
 
 
 @dataclass
 class ResumeConfig:
     run_id: str
     runs_dir: Path
-    mock: bool = False
 
 
 def run_problem(config: RunConfig) -> dict[str, Any]:
@@ -41,7 +39,7 @@ def run_problem(config: RunConfig) -> dict[str, Any]:
 
     documents, errors = load_evidence_folder(evidence_dir)
     write_evidence_artifacts(documents, errors, run_dir / "evidence")
-    runner = MockLLMRunner() if config.mock else CodexLLMRunner()
+    runner = CodexLLMRunner()
     context = initial_context(problem_text, documents, errors)
     intake = runner.run_json("intake", prompt_for("intake", context), run_dir)
     write_phase(run_dir, 1, "intake", intake)
@@ -55,7 +53,7 @@ def run_problem(config: RunConfig) -> dict[str, Any]:
         "current_phase": 1,
         "gate_pending": 1,
         "status": "waiting_for_gate_1",
-        "mock": config.mock,
+        "llm_runner": "codex-cli",
     }
     write_json(run_dir / "meta.json", meta)
     return {**meta, "gate_file": display_path(gate_path)}
@@ -64,6 +62,8 @@ def run_problem(config: RunConfig) -> dict[str, Any]:
 def resume_run(config: ResumeConfig) -> dict[str, Any]:
     run_dir = config.runs_dir.expanduser().resolve() / config.run_id
     meta = read_json(run_dir / "meta.json")
+    if meta.get("llm_runner") != "codex-cli":
+        raise ValueError("This run was created before Codex-only metadata. Start a new Codex-backed run instead.")
     pending = meta.get("gate_pending")
     if not pending:
         return {**meta, "message": "No gate pending."}
@@ -88,7 +88,7 @@ def resume_run(config: ResumeConfig) -> dict[str, Any]:
         write_json(run_dir / "meta.json", meta)
         return {**meta, "message": "Revision request recorded. Re-run support can be added in a later version."}
 
-    runner = MockLLMRunner() if bool(meta.get("mock")) or config.mock else CodexLLMRunner()
+    runner = CodexLLMRunner()
     if int(pending) == 1:
         result = run_until_gate_2(run_dir, meta, runner)
     elif int(pending) == 2:

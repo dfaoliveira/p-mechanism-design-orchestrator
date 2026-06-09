@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "desired_behavior": {
+      "type": "string"
+    },
+    "open_questions": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "problem_statement": {
+      "type": "string"
+    },
+    "scope_boundaries": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "stakeholders": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "success_criteria": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "problem_statement",
+    "desired_behavior",
+    "scope_boundaries",
+    "stakeholders",
+    "success_criteria",
+    "open_questions"
+  ],
+  "title": "IntakeFraming",
+  "type": "object"
+}

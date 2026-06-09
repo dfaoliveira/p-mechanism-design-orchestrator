@@ -1,0 +1,247 @@
+{
+  "documents": [
+    {
+      "char_count": 568,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "agent_usage_survey.txt",
+      "path": "agent_usage_survey.txt",
+      "sha256": "0742ac276e1c1557ea9253e960fa084163f4fc00177ffa42d0e376d0f56fc4b0",
+      "size_bytes": 569,
+      "source_id": "S001"
+    },
+    {
+      "char_count": 632,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "architecture_review_notes.md",
+      "path": "architecture_review_notes.md",
+      "sha256": "94ad499f489742d8bf87db929115035661da60a5f87d4fbb2514a3e8d6cfb733",
+      "size_bytes": 633,
+      "source_id": "S002"
+    },
+    {
+      "char_count": 513,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "code_owner_exception_log.json",
+      "path": "code_owner_exception_log.json",
+      "sha256": "99620ea7af90b0b64f2f92f2f8019be8d7caab44ebc9c17cb543cb182f2784cc",
+      "size_bytes": 579,
+      "source_id": "S003"
+    },
+    {
+      "char_count": 683,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "email_engineering_manager_review_policy.txt",
+      "path": "email_engineering_manager_review_policy.txt",
+      "sha256": "bb113032f4340d257a7347751ce30004eaf34fe1d6ae2ddc2bc93528a6682eb6",
+      "size_bytes": 684,
+      "source_id": "S004"
+    },
+    {
+      "char_count": 586,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "metrics_snapshot.json",
+      "path": "metrics_snapshot.json",
+      "sha256": "37a00e90603863744258dbb8b975196c016e05b17900fb711a3501fea41462ed",
+      "size_bytes": 601,
+      "source_id": "S005"
+    },
+    {
+      "char_count": 619,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "pilot_success_criteria.md",
+      "path": "pilot_success_criteria.md",
+      "sha256": "a0aa663962bdbebaf8d42a5e6f7c97509a80d8441135e3ffe82b718b336b751d",
+      "size_bytes": 620,
+      "source_id": "S006"
+    },
+    {
+      "char_count": 559,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "platform_bot_proposal.md",
+      "path": "platform_bot_proposal.md",
+      "sha256": "40f235ca69a6785fc560bae11559d63f7685b4e1cb5fa1c002576e89b1c308e0",
+      "size_bytes": 560,
+      "source_id": "S007"
+    },
+    {
+      "char_count": 588,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "post_merge_audit_sample.json",
+      "path": "post_merge_audit_sample.json",
+      "sha256": "a5c325f908e13900e85ea6eba9a1cf07148f425fa916bef11dbb23426d15db66",
+      "size_bytes": 657,
+      "source_id": "S008"
+    },
+    {
+      "char_count": 1062,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "pr_dataset_week_1.json",
+      "path": "pr_dataset_week_1.json",
+      "sha256": "0a5407df9984943169ef32257766e704c4f48c1addf5a8f011aa25b39c199291",
+      "size_bytes": 1178,
+      "source_id": "S009"
+    },
+    {
+      "char_count": 925,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "pr_dataset_week_2.json",
+      "path": "pr_dataset_week_2.json",
+      "sha256": "1adf7272dba7211fbba72f555b329eb170c6150b2bfc544231980d2b4802e49b",
+      "size_bytes": 1040,
+      "source_id": "S010"
+    },
+    {
+      "char_count": 590,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "pr_template_before_after.md",
+      "path": "pr_template_before_after.md",
+      "sha256": "b9a7b0ae5347646eb62f6b12c4494c38c4da0538a8e362ce15ec3ea799936a4f",
+      "size_bytes": 591,
+      "source_id": "S011"
+    },
+    {
+      "char_count": 847,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "pull_request_observations.md",
+      "path": "pull_request_observations.md",
+      "sha256": "99e762a454a279893060eb4b534b2301fff5139dbbebb0c802c6a77829fc059b",
+      "size_bytes": 848,
+      "source_id": "S012"
+    },
+    {
+      "char_count": 600,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "review_calibration_meeting_notes.md",
+      "path": "review_calibration_meeting_notes.md",
+      "sha256": "df4c4b4c5a0d61e31863a2bcf1c4687a1919fbba0327678952c7603201059ce7",
+      "size_bytes": 601,
+      "source_id": "S013"
+    },
+    {
+      "char_count": 669,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "reviewer_feedback.txt",
+      "path": "reviewer_feedback.txt",
+      "sha256": "7e594093dc021599cc6314232142d5a785d97e488f7f092ae6cfddf928965bd9",
+      "size_bytes": 670,
+      "source_id": "S014"
+    },
+    {
+      "char_count": 649,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "reviewer_interview_notes.md",
+      "path": "reviewer_interview_notes.md",
+      "sha256": "19fb2701b6267cdbc644e36eaecd0efeacbec7405a3fb8556bf2a4085dfc96ca",
+      "size_bytes": 650,
+      "source_id": "S015"
+    },
+    {
+      "char_count": 600,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "reviewer_load_metrics.json",
+      "path": "reviewer_load_metrics.json",
+      "sha256": "787667ad9ae19ca2885f190117a6923b376bb521b4f73ddfbe0c1b0c18b5e4cd",
+      "size_bytes": 594,
+      "source_id": "S016"
+    },
+    {
+      "char_count": 581,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "rework_root_cause_notes.md",
+      "path": "rework_root_cause_notes.md",
+      "sha256": "6d347123642084e65ad34afecea8ef40c2bda43480c5e621f7466f2950b411f8",
+      "size_bytes": 582,
+      "source_id": "S017"
+    },
+    {
+      "char_count": 648,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "risk_label_draft.md",
+      "path": "risk_label_draft.md",
+      "sha256": "f061cf5300f52c19b94573e48b1d9b530129e99fc9330a1c552222e67ab296e3",
+      "size_bytes": 649,
+      "source_id": "S018"
+    },
+    {
+      "char_count": 683,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "slack_incident_rework_thread.md",
+      "path": "slack_incident_rework_thread.md",
+      "sha256": "12c6ced0c9ca2985c7e7ca1df255694aeafba1cc5a33bb0e1a96847eb7a9edf2",
+      "size_bytes": 684,
+      "source_id": "S019"
+    },
+    {
+      "char_count": 726,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "slack_review_channel_week_2.md",
+      "path": "slack_review_channel_week_2.md",
+      "sha256": "a0bc91dc5bd6d214f91152a2da6c747a1ea572093ddb0d1cbf525f97c942b10a",
+      "size_bytes": 727,
+      "source_id": "S020"
+    },
+    {
+      "char_count": 653,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "ticket_review_latency_spike.md",
+      "path": "ticket_review_latency_spike.md",
+      "sha256": "de8075f226f5e0fbdf3c6461979889a65e63d4a88e7591dc8bbbc7380f19b52c",
+      "size_bytes": 654,
+      "source_id": "S021"
+    },
+    {
+      "char_count": 603,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "ticket_rework_checkout_retry.md",
+      "path": "ticket_rework_checkout_retry.md",
+      "sha256": "17966fbc74e0a5ce8ecdecba527471e373c9a6ce86175be6a90353441bc2d089",
+      "size_bytes": 604,
+      "source_id": "S022"
+    }
+  ],
+  "errors": []
+}

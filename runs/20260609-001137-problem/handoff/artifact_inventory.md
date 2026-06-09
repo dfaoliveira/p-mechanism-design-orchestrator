@@ -1,0 +1,52 @@
+# Artifact Inventory
+
+- **Launch Tier Rubric**
+  - Purpose: Classify every launch as minor, standard, or major using explicit criteria before launch planning closes.
+  - Owner: Mechanism owner
+  - Required fields: customer visibility, customer or data impact, rollback complexity, support dependency, legal dependency, analytics dependency, marketing/customer-communication reach, functional dependency breadth, executive visibility, tier decision, tier rationale, reviewer for downgrade
+  - Update cadence: Reviewed quarterly and versioned prospectively.
+- **Minor Launch Owner Note**
+  - Purpose: Preserve a lightweight path for low-risk launches without forcing full cross-functional readiness workflow.
+  - Owner: Launch owner
+  - Required fields: launch owner, change summary, launch date, low-risk rationale, customer/data impact statement, rollback note, confirmation of no new legal/support/analytics dependency
+  - Update cadence: Created once at intake; sampled quarterly.
+- **Readiness Record**
+  - Purpose: Single inspectable source of truth for standard and major launch readiness.
+  - Owner: Launch owner
+  - Required fields: launch tier, tier rationale, launch date, owner matrix, domain statuses, required evidence by domain, evidence links, approved exceptions, blocker register link, late-change log link, copy version, QA summary, legal approval, support runbook, analytics validation, rollback criteria, go/no-go decision, residual risks, post-launch observations, retro notes, revision log
+  - Update cadence: Created at intake; updated at every checkpoint and within one business day of material decisions.
+- **Owner Matrix**
+  - Purpose: Ensure every readiness domain and customer-facing risk has an accountable owner and backup.
+  - Owner: Launch owner
+  - Required fields: domain, owner, backup, expected evidence, due date, escalation path
+  - Update cadence: Set at intake; rechecked at each checkpoint.
+- **Blocker Register**
+  - Purpose: Track unresolved readiness gaps with aging, ownership, next action, and escalation.
+  - Owner: Launch owner
+  - Required fields: blocker id, domain, severity, owner, backup, opened_at, age_days, first_known_source, status, next_action, due_date, escalation_path, dependency, evidence_link, resolution note
+  - Update cadence: Reviewed at two-week, one-week, and go/no-go checkpoints; stale blockers escalated after seven calendar days.
+- **Late-Change Log**
+  - Purpose: Make post-signoff customer-facing copy or instrumentation changes visible and trigger readiness resets.
+  - Owner: Marketing owner with QA and Legal owners
+  - Required fields: change id, changed artifact, previous version, new version, changed_by, timestamp, affected domains, QA reset required, legal reset required, analytics reset required, decision
+  - Update cadence: Updated whenever customer-facing copy, claims, workflow description, settings behavior, known-issues language, or analytics instrumentation changes after signoff.
+- **Residual-Risk Register**
+  - Purpose: Separate accepted launch risk from unresolved blockers and make acceptance auditable.
+  - Owner: Launch owner
+  - Required fields: risk, affected customer/workflow, reason green is not possible, functional owner, approver, mitigation, monitoring signal, manual fallback, expiry or review time, decision timestamp, retro outcome
+  - Update cadence: Created or updated at go/no-go; reviewed during 24-hour check and one-week retro.
+- **Go/No-Go Decision Record**
+  - Purpose: Capture immutable launch, delay, scope-reduce, or no-launch decision with evidence and residual-risk handling.
+  - Owner: Launch owner
+  - Required fields: decision, decision timestamp, attendees or reviewers, domain statuses, open blockers, accepted residual risks, approver, scope changes, launch conditions, post-launch monitoring plan
+  - Update cadence: Completed within 48 hours before launch and locked after decision, with append-only corrections.
+- **Post-Launch Monitoring Notes**
+  - Purpose: Confirm first-2-hour technical health and first-24-hour support/analytics readiness outcomes.
+  - Owner: Engineering owner, Support owner, and Analytics owner
+  - Required fields: technical health result, event stream confirmation, dashboard confidence, support ticket volume, ticket tags used, severity-one escalations, manual monitoring results, rollback criteria status, follow-up owners
+  - Update cadence: Engineering updates within two hours; support and analytics update within 24 hours.
+- **Retro And Mechanism Revision Log**
+  - Purpose: Convert repeated readiness failures into versioned mechanism changes without uncontrolled process growth.
+  - Owner: Mechanism owner with launch owner
+  - Required fields: retro date, misses, what worked, recurring gap category, proposed rule change, field deletion or simplification review, decision, owner, effective date, version
+  - Update cadence: One week after each standard or major launch; mechanism owner reviews quarterly.

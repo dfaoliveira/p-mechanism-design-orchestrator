@@ -1,6 +1,6 @@
 Subject: Synthetic proposal for AI-assisted PR review pilot
-From: Taylor Brooks <taylor@example.com>
-To: web-platform@example.com
+From: Taylor Brooks <synthetic-engineering-manager>
+To: web-platform
 
 Synthetic public teaching data for the AI-assisted code review mechanism example.
 

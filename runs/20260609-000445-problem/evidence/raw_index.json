@@ -1,0 +1,236 @@
+{
+  "documents": [
+    {
+      "char_count": 557,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "customer_email_admin_confusion.txt",
+      "path": "customer_email_admin_confusion.txt",
+      "sha256": "6010bc59eca1164ae47ba2a6d04ac717962bb6f295912e752b7d1d83625b3645",
+      "size_bytes": 558,
+      "source_id": "S001"
+    },
+    {
+      "char_count": 538,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "customer_email_audit_export.txt",
+      "path": "customer_email_audit_export.txt",
+      "sha256": "ed1b59c9122da9893da8435147dab028057f3112ed4023c970f47b084ca2e82e",
+      "size_bytes": 539,
+      "source_id": "S002"
+    },
+    {
+      "char_count": 583,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "customer_success_call_notes.md",
+      "path": "customer_success_call_notes.md",
+      "sha256": "31abf32e85e4a3095351fe52dbe7af084059ef89759ba1a0a08eeb991932d3ee",
+      "size_bytes": 584,
+      "source_id": "S003"
+    },
+    {
+      "char_count": 544,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "evidence_score_rubric.md",
+      "path": "evidence_score_rubric.md",
+      "sha256": "ffdfcf2468e8672272e47c673d3546928792d8035370517c1280539f12a1c2ac",
+      "size_bytes": 545,
+      "source_id": "S004"
+    },
+    {
+      "char_count": 416,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "feedback_intake_form_draft.md",
+      "path": "feedback_intake_form_draft.md",
+      "sha256": "715c4930c3b4cb5c580ef7308801003f1b4d3a55948fa01803f70dfe40fba8c4",
+      "size_bytes": 417,
+      "source_id": "S005"
+    },
+    {
+      "char_count": 673,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "feedback_themes.md",
+      "path": "feedback_themes.md",
+      "sha256": "76b5ca40fb2990264af9dc3ff2aa363bf71268aa3a39dc67cd38cba9940f5b22",
+      "size_bytes": 674,
+      "source_id": "S006"
+    },
+    {
+      "char_count": 475,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "pm_private_notes_public_safe.md",
+      "path": "pm_private_notes_public_safe.md",
+      "sha256": "d1d02dd3911995390e68431211bfa652cfebf4ad258ea023aa550485090b27c6",
+      "size_bytes": 476,
+      "source_id": "S007"
+    },
+    {
+      "char_count": 612,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "product_review_meeting_notes.md",
+      "path": "product_review_meeting_notes.md",
+      "sha256": "7838e0aabce99393f2c7ff52eb16dae637aa5cfa7b5bb8252f86928bdfc2bf62",
+      "size_bytes": 613,
+      "source_id": "S008"
+    },
+    {
+      "char_count": 728,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "repeated_theme_audit.json",
+      "path": "repeated_theme_audit.json",
+      "sha256": "487e33655ff56e4de7d9eed6cedddaa6bf7bb9ca8926c3d3115dcc0d8ff2ef3f",
+      "size_bytes": 705,
+      "source_id": "S009"
+    },
+    {
+      "char_count": 788,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "roadmap_decision_log_draft.json",
+      "path": "roadmap_decision_log_draft.json",
+      "sha256": "c32d9ae4e393f78e38c3e6938a7d3437743aa2638b1d82f15e2f4232ab9849e7",
+      "size_bytes": 870,
+      "source_id": "S010"
+    },
+    {
+      "char_count": 530,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "sales_note_enterprise_renewal.md",
+      "path": "sales_note_enterprise_renewal.md",
+      "sha256": "d4c9edb81c47b260158e8efa08459f2f17867ea7b356b07b6127ade31cd71962",
+      "size_bytes": 531,
+      "source_id": "S011"
+    },
+    {
+      "char_count": 586,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "sales_note_loud_customer_request.md",
+      "path": "sales_note_loud_customer_request.md",
+      "sha256": "f7b6bedb57c9ecb9caa257d39ad2a390207f271dc111323ec1ae17f492fdf246",
+      "size_bytes": 587,
+      "source_id": "S012"
+    },
+    {
+      "char_count": 639,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "slack_feedback_triage_weekly.md",
+      "path": "slack_feedback_triage_weekly.md",
+      "sha256": "638c8315bb1aeb32fc0054bc3bbe06c9a2b7a518d478d985b2097d4fa2f591cc",
+      "size_bytes": 640,
+      "source_id": "S013"
+    },
+    {
+      "char_count": 572,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "slack_support_sales_conflict.md",
+      "path": "slack_support_sales_conflict.md",
+      "sha256": "30f430dd31591924b771ced6bdeaf853b6323462d09fd9247b700d7a0052cae8",
+      "size_bytes": 573,
+      "source_id": "S014"
+    },
+    {
+      "char_count": 636,
+      "extension": ".txt",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "submitter_followup_examples.txt",
+      "path": "submitter_followup_examples.txt",
+      "sha256": "9fde1d3374210488907e846894c0e60df53dec82f894c287b4763454f2b83d32",
+      "size_bytes": 637,
+      "source_id": "S015"
+    },
+    {
+      "char_count": 604,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "support_ticket_cluster_activation.md",
+      "path": "support_ticket_cluster_activation.md",
+      "sha256": "f2fd7e587c6c2d21ae53303b00000b77d2b907e65d9ed8a8fdb3da89a5b517cb",
+      "size_bytes": 605,
+      "source_id": "S016"
+    },
+    {
+      "char_count": 641,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "support_ticket_cluster_audit_history.md",
+      "path": "support_ticket_cluster_audit_history.md",
+      "sha256": "92e8ca3e8900bbc14251b0220b92be912af01ebb8e87832174406e40740f36da",
+      "size_bytes": 642,
+      "source_id": "S017"
+    },
+    {
+      "char_count": 489,
+      "extension": ".json",
+      "extraction_method": "json",
+      "extraction_warnings": [],
+      "filename": "triage_metrics.json",
+      "path": "triage_metrics.json",
+      "sha256": "99c94554da4163a2c8f1b214b5ea69f355562b974c7e526eb4d63ecb9f159a21",
+      "size_bytes": 501,
+      "source_id": "S018"
+    },
+    {
+      "char_count": 529,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "user_interview_admin_onboarding.md",
+      "path": "user_interview_admin_onboarding.md",
+      "sha256": "de7c7524e78c6bc7124c083a9b3e9f93e7e8aa63e1884d098f9ae967e1c4593f",
+      "size_bytes": 530,
+      "source_id": "S019"
+    },
+    {
+      "char_count": 535,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "user_interview_advanced_config.md",
+      "path": "user_interview_advanced_config.md",
+      "sha256": "2e803d70ea8347526aaf5172d4934fd83fb4548a283bdc6fe5f857e8d9128b6b",
+      "size_bytes": 536,
+      "source_id": "S020"
+    },
+    {
+      "char_count": 534,
+      "extension": ".md",
+      "extraction_method": "text",
+      "extraction_warnings": [],
+      "filename": "win_loss_notes.md",
+      "path": "win_loss_notes.md",
+      "sha256": "80877e488fecb9107a9b8e5e252ead65839b396505ffab9d73374d32c2c81e80",
+      "size_bytes": 535,
+      "source_id": "S021"
+    }
+  ],
+  "errors": []
+}

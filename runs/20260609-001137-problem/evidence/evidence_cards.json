@@ -1,0 +1,128 @@
+{
+  "evidence_cards": [
+    {
+      "claim_supported": "Major customer-visible launches need a tiered readiness path because risk can span UI, documentation, support workflows, marketing copy, analytics, rollback communications, legal review, and customer communications.",
+      "confidence": "high",
+      "evidence_id": "E001",
+      "notes": "Supports a major-launch trigger based on customer visibility, dependency breadth, analytics need, rollback and communication complexity, and executive-sponsor involvement.",
+      "source_id": "S010,S012",
+      "summary": "The tier rubric distinguishes minor, standard, and major launches; the launch brief describes a major admin workflow launch touching multiple functions."
+    },
+    {
+      "claim_supported": "A lightweight minor path is necessary to avoid turning launch readiness into heavyweight ceremony for low-risk changes.",
+      "confidence": "high",
+      "evidence_id": "E002",
+      "notes": "Adoption burden control: require a brief owner note and documented low-risk rationale instead of full cross-functional gating.",
+      "source_id": "S008,S010,S015",
+      "summary": "A documentation-only update with no data impact, rollback complexity, or support/legal dependency was approved for a minor path."
+    },
+    {
+      "claim_supported": "Readiness issues were surfaced in meetings and Slack, but the mechanism needs an inspectable readiness record with owners, blocker age, and evidence links.",
+      "confidence": "high",
+      "evidence_id": "E003",
+      "notes": "Artifact implication: Slack decisions and checkpoint findings should be copied into the readiness record, blocker register, and go/no-go notes.",
+      "source_id": "S014,S015,S019,S020,S021",
+      "summary": "Multiple excerpts show important launch risks discussed outside the readiness record, including support escalation, rollback criteria, analytics confidence, and accepted residual risk."
+    },
+    {
+      "claim_supported": "Named domain owners and backups reduce unowned customer-facing risk and clarify accountability across launch functions.",
+      "confidence": "high",
+      "evidence_id": "E004",
+      "notes": "Role implication: each readiness domain should have an owner, backup, expected evidence, and escalation path before the first checkpoint.",
+      "source_id": "S011,S016,S020",
+      "summary": "The owner matrix assigns Engineering, QA, Support, Legal, Marketing, and Analytics owners and backups; retro notes say named owners reduced last-minute confusion."
+    },
+    {
+      "claim_supported": "Blockers require aging, next action, owner, status, and escalation controls because unresolved items persisted across checkpoints.",
+      "confidence": "high",
+      "evidence_id": "E005",
+      "notes": "Inspection implication: blockers older than seven days should escalate; late blockers should be tracked separately from known unresolved risks.",
+      "source_id": "S002,S003,S014,S017",
+      "summary": "Two-week and one-week blocker registers show support, legal, analytics, marketing, and rollback items with ages from 1 to 14 days; release snapshot reports three blockers older than seven days and four late blockers."
+    },
+    {
+      "claim_supported": "Green readiness status is unreliable without evidence links or accepted exceptions.",
+      "confidence": "high",
+      "evidence_id": "E006",
+      "notes": "Anti-gaming control: green status should be invalid unless linked evidence or a documented exception is present; audits should sample evidence validity.",
+      "source_id": "S011,S017,S002",
+      "summary": "Retro notes report green items lacking evidence links; release snapshot counts six green items without evidence and 11 items with evidence links out of 24 readiness items."
+    },
+    {
+      "claim_supported": "Analytics readiness needs independent production validation, not only staging checks, before a launch can be considered fully green.",
+      "confidence": "high",
+      "evidence_id": "E007",
+      "notes": "Metric implication: evidence should distinguish staging validation, production event-name validation, dashboard confidence, manual monitoring plan, and success/rollback confirmation metrics.",
+      "source_id": "S001,S003,S009,S013,S017,S019",
+      "summary": "Evidence repeatedly shows production event-name mismatch, dashboard confidence remaining yellow, staging-only validation, and manual first-24-hour monitoring as mitigation."
+    },
+    {
+      "claim_supported": "Late customer-facing copy changes should reset affected QA and legal readiness because they can invalidate prior review and tests.",
+      "confidence": "high",
+      "evidence_id": "E008",
+      "notes": "Revision rule: freeze reviewable copy before the one-week checkpoint; reopen QA/legal readiness when copy changes after signoff.",
+      "source_id": "S005,S006,S011,S013,S014",
+      "summary": "Legal review started late after final copy changed; marketing changed headline and feature description after QA; QA found copy mismatch and requested rules for late copy and analytics changes."
+    },
+    {
+      "claim_supported": "Support readiness must include enablement, known-issues language, ticket tagging, first-24-hour escalation path, and engineering triage owner.",
+      "confidence": "high",
+      "evidence_id": "E009",
+      "notes": "Workflow implication: support cannot be green on docs alone if escalation and first-24-hour ownership remain ambiguous.",
+      "source_id": "S004,S007,S014,S021,S002",
+      "summary": "Support enablement was yellow due to ambiguous escalation, while later runbook evidence specifies ticket tag, severity-one escalation owner, known-issues language, and manual sampling when analytics is yellow."
+    },
+    {
+      "claim_supported": "Rollback readiness requires written invocation criteria, execution owner, customer communication path, drill evidence, and metric confirmation.",
+      "confidence": "high",
+      "evidence_id": "E010",
+      "notes": "Artifact implication: rollback criteria should be required before go/no-go, and metric lag should be recorded as residual risk or monitoring constraint.",
+      "source_id": "S001,S002,S014,S018,S020",
+      "summary": "Rollback was technically straightforward and staged rollback completed in 14 minutes, but criteria were unwritten, customer notification ownership was unclear, and analytics confirmation lagged by 20 minutes."
+    },
+    {
+      "claim_supported": "Residual launch risk can be accepted, but the decision must identify approver, mitigation, monitoring owner, and review window.",
+      "confidence": "high",
+      "evidence_id": "E011",
+      "notes": "Decision-rights implication: major-launch yellow items require explicit residual-risk acceptance rather than informal consensus.",
+      "source_id": "S009,S019,S001,S021",
+      "summary": "Go/no-go evidence approved launch with analytics confidence yellow, using manual support monitoring and engineering event-stream confirmation within two hours, accepted by an executive sponsor."
+    },
+    {
+      "claim_supported": "Customer-facing readiness includes documentation, release notes, known-issues language, settings-change clarity, and support workflow clarity, not only product behavior or marketing copy.",
+      "confidence": "medium",
+      "evidence_id": "E012",
+      "notes": "Scope implication: readiness domains should include customer communication and support documentation evidence for standard and major launches.",
+      "source_id": "S004,S007,S021",
+      "summary": "Advisory feedback requested admin-facing release notes, clarity about settings changes, and known-issues notes; support evidence ties this to first-24-hour handling."
+    },
+    {
+      "claim_supported": "Readiness metrics can make mechanism health inspectable and reveal gaming or adoption problems.",
+      "confidence": "high",
+      "evidence_id": "E013",
+      "notes": "Metric definitions supported by evidence: owner coverage, evidence coverage, stale blocker count, late blocker count, green-without-evidence count, readiness-at-one-week, and items first discovered in the final week.",
+      "source_id": "S017,S011,S002,S003",
+      "summary": "Release snapshot provides counts for readiness items, named owners, evidence links, green-without-evidence items, stale blockers, late blockers, and readiness at two-week and one-week checkpoints."
+    },
+    {
+      "claim_supported": "Post-launch retrospectives should revise the mechanism when recurring gaps appear, especially analytics confidence, missing evidence, blocker aging, late copy changes, and rollback ambiguity.",
+      "confidence": "high",
+      "evidence_id": "E014",
+      "notes": "Revision rule: retro findings should produce versioned mechanism changes reviewed on a fixed cadence and applied prospectively.",
+      "source_id": "S011,S013,S018,S015",
+      "summary": "Retro and QA notes identify repeated mechanism gaps and candidate revisions: evidence links for green status, blocker age escalation, late copy changes as readiness-impacting, and rollback clarity."
+    }
+  ],
+  "evidence_gaps": [
+    "Exact tier thresholds are still undefined: customer impact levels, data impact, rollback complexity, support/legal dependency, marketing reach, dependency breadth, and executive visibility need measurable criteria.",
+    "Decision rights remain incomplete for yellow readiness at go/no-go: evidence shows an executive sponsor accepted one residual risk, but does not define when launch owner, functional owner, sponsor, or quorum is required.",
+    "Hosting systems are unspecified for the readiness record, blocker register, evidence links, go/no-go record, late-change log, residual-risk register, monitoring notes, and revision history.",
+    "Minimum acceptable evidence per domain is not fully defined, including what counts as valid analytics evidence, support evidence, legal approval, QA retest evidence, rollback rehearsal evidence, and approved exceptions.",
+    "Independent verification rules are missing for owner self-attestation, especially analytics production validation, green status evidence, rollback drill proof, and support escalation readiness.",
+    "Delay policy is unresolved: the evidence does not define how much schedule slip is acceptable when analytics, copy, legal, rollback, or support readiness remains yellow or red.",
+    "Inspection cadence is suggested but not fully operationalized: exact checkpoints, required attendees, required artifacts, and pass/fail criteria need definition for intake, four-week, two-week, one-week, go/no-go, two-hour, 24-hour, retro, and quarterly reviews.",
+    "Anti-gaming controls need sharper rules for tier downgrades, launch splitting to avoid thresholds, moving decisions into chat, marking green without evidence, accepting residual risk without mitigation, and changing copy after QA without resetting readiness.",
+    "Rollout plan is not evidenced: pilot scope, training, templates, owner enablement, adoption metrics, audit sampling rate, and transition from old behavior to the new mechanism are not specified.",
+    "Metric formulas need final operational definitions for numerator, denominator, timestamp source, launch inclusion rules, evidence-link validity, stale blocker age, late blocker discovery time, and readiness-at-one-week status treatment."
+  ]
+}

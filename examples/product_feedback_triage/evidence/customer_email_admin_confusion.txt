@@ -1,6 +1,6 @@
 Subject: Synthetic feedback on admin setup
-From: Jamie Patel <jamie@northstar-example.com>
-To: support@example.com
+From: Jamie Patel <synthetic-admin-contact>
+To: support
 
 Synthetic public teaching data for the product feedback triage mechanism example.
 

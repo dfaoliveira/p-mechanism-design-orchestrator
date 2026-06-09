@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "evidence_cards": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "claim_supported": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "string"
+          },
+          "evidence_id": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "evidence_id",
+          "source_id",
+          "summary",
+          "claim_supported",
+          "confidence",
+          "notes"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "evidence_gaps": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "evidence_cards",
+    "evidence_gaps"
+  ],
+  "title": "EvidenceSynthesis",
+  "type": "object"
+}

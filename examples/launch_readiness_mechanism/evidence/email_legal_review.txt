@@ -1,6 +1,6 @@
 Subject: Synthetic legal review: customer-facing launch language
-From: Sam <sam@example.com>
-To: launch-owner@example.com
+From: Sam <synthetic-legal-reviewer>
+To: launch-owner
 
 Synthetic public teaching data for the launch readiness mechanism example.
 

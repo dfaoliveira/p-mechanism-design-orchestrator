@@ -1,0 +1,42 @@
+# Artifact Inventory
+
+- **PR risk block**
+  - Purpose: Make review depth selectable before the reviewer reads the full diff.
+  - Owner: Author
+  - Required fields: risk_label: low, medium, high, or critical, behavior_change_summary, reason_for_label, test_evidence_note naming the behavior or risky path covered, reversibility_statement, agent_use_note when agent-assisted, generated_code_inspection_note when agent-assisted, manual_edits_made when agent-assisted, generated_code_rejected_or_not_accepted when applicable, medium_block: affected behavior, service boundary or customer-visible path, test type, owner needed, rollback outline, high_block: risky-path evidence, rollback proof or fallback, owner/tech-lead reviewer, observability or post-merge check when relevant, explicit non-goals, critical_block: local critical checklist, designated owner path, containment or rollback plan, required follow-up audit
+  - Update cadence: Completed before review request; updated whenever label, evidence, rollback, or scope changes.
+- **Reviewer escalation comment**
+  - Purpose: Create a procedural, non-personal way to request deeper evidence or a higher label.
+  - Owner: Reviewer
+  - Required fields: proposed_label, behavior_risk_reason, missing_or_weak_evidence, requested_author_action, merge_condition, final_disposition_or_link_to_adjudication
+  - Update cadence: Posted when reviewer believes the PR is under-labeled; resolved before merge.
+- **Side-channel copy-back note**
+  - Purpose: Preserve Slack or other side-channel decisions in the PR record.
+  - Owner: Author by default; reviewer if reviewer initiated escalation
+  - Required fields: decision_source, date, participants_or_roles, final_label_if_changed, behavior_risk_reason, test_scope_decision, rollback_decision, required_evidence_or_merge_condition, link_or_reference_to_comment
+  - Update cadence: Before merge or within one business day of the side-channel decision, whichever comes first.
+- **Local critical-risk register**
+  - Purpose: Define repository or service-area triggers for critical changes without inventing generic company-wide thresholds.
+  - Owner: Code owner with tech lead approval
+  - Required fields: service_or_repository_area, critical_triggers for security, compliance, billing, auth, destructive migration, production incident, and launch-blocking changes where applicable, designated_owner_path, required approvals, rollback_or_containment_standard, post-merge audit requirement, last_reviewed_date
+  - Update cadence: Monthly and after incidents, severe missed-risk rework, or ownership changes.
+- **Exception log**
+  - Purpose: Record approved deviations from owner review, split-review, rollback, or evidence requirements.
+  - Owner: Tech lead
+  - Required fields: date, pr, risk_label, exception_type, reason, mitigation, approver, expiration_or_follow_up_date, calibration_disposition
+  - Update cadence: Updated at exception approval; reviewed weekly.
+- **Post-merge audit sample record**
+  - Purpose: Check whether labels matched actual behavior risk and whether evidence was adequate.
+  - Owner: Rotating audit owner
+  - Required fields: sample_period, pr, declared_label, actual_behavior_surface, rollback_difficulty, test_adequacy, generated_test_rubric_result, side_channel_copy_back_status, follow_up_fixes, audit_finding, remediation_owner, remediation_due_date
+  - Update cadence: Weekly sample; immediate record for every critical merge.
+- **Team metrics view**
+  - Purpose: Inspect workflow health without ranking individuals.
+  - Owner: Platform or developer-experience owner
+  - Required fields: label_presence_rate, reviewer_escalation_rate, review_latency_by_risk_label, missed_risk_rework, reviewer_context_request_count, slack_decision_copy_back_rate, exception_count_by_label, low_risk_latency, reviewer_load_concentration with minimum sample suppression, dashboard_use_notice prohibiting individual ranking
+  - Update cadence: Refreshed weekly; metric definitions reviewed monthly.
+- **Weekly calibration notes**
+  - Purpose: Convert evidence from escalations, audits, exceptions, and metrics into recurring process adjustments.
+  - Owner: Team lead or rotating facilitator
+  - Required fields: period, label_escalations_reviewed, one_rework_case_reviewed, low_risk_burden_decision, reviewer_load_decision, exceptions_reviewed, copy_back_failures_reviewed, actions_taken, no_change_decisions, owners, due_dates
+  - Update cadence: Weekly.

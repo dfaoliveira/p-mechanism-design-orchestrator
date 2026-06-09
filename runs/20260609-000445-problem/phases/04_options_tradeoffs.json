@@ -1,0 +1,57 @@
+{
+  "options": [
+    {
+      "adoption_cost": "Medium. Frontline teams complete a short required form; product carries most scoring and synthesis work; weekly triage needs 60-90 minutes plus monthly hygiene review.",
+      "description": "Blueprint: Evidence Ledger with Weekly Product Triage. Triggers: any feedback tied to a customer workflow, support burden, renewal or expansion risk, interview insight, win/loss note, compliance need, repeated account signal, or roadmap request enters intake within two business days; vague or non-material notes may be logged as below-threshold observations. Workflow: submitter files intake; product deduplicates by independent account; PM links the item to an existing theme or opens a new theme; triage separates urgency, revenue pressure, source quality, job clarity, segment fit, strategy fit, breadth, and solution complexity; PM assigns disposition: accept for discovery, learn more, defer, reject, strategic exception, link to roadmap theme, or below threshold; owner sends submitter follow-up with rationale and evidence needed next. Roles: submitters provide source context and confidence; product owns scoring, grouping, disposition, and follow-up; design/research validates jobs and workflow conflicts; engineering adds feasibility notes; leadership approves strategic exceptions that override weak evidence. Artifacts: intake record with channel, submitter, date, segment, account or anonymized group, job to be done, quote or summary, business impact, urgency, frequency signal, confidence, visibility note, source link if allowed, and revenue-pressure flag; theme register with linked intake IDs, independent-account count, channel mix, score components, disposition, owner, next review date, and duplicate notes; decision log with rationale, trade-offs, follow-up text, revisit trigger, exception flag, and stale-theme expiration. Metrics: intake completeness rate, clear-job rate, source-link coverage, independent accounts per theme, clustered-account ratio, rationale gap rate, follow-up latency, unsupported-sales-note rate, and revisit-validity rate. Anti-gaming: raw ticket count is never breadth; repeated notes from one account collapse; revenue pressure is separate from evidence quality; sales and win/loss notes are supporting evidence unless they include direct workflow evidence; submitters cannot edit scores after triage; reopening requires the logged revisit trigger or leadership exception review. Inspection cadence: weekly triage, monthly decision-log hygiene, quarterly metric and scoring review, pre-roadmap audit of exceptions. Rollout: pilot one feedback cycle with product, support, sales, customer success, design/research, and engineering; baseline completeness, relitigation, rationale gaps, and follow-up latency; expand automation only after adoption friction is visible. Revision rules: adjust required fields, score weights, decision lanes, and exception cadence when inspection shows missing jobs, high clustered-account ratios, unsupported revenue escalation, delayed follow-up, excessive reopening without new evidence, or submitter drop-off.",
+      "name": "Evidence Ledger and Weekly Triage",
+      "option_id": "option_1",
+      "risks": [
+        "Triage can become meeting-heavy if every weak note is discussed instead of batched or marked below threshold.",
+        "PMs may still apply strategy fit inconsistently unless quarterly calibration is real.",
+        "Submitter follow-up can decay unless follow-up latency is owned and inspected."
+      ],
+      "tradeoffs": [
+        "Best balance of judgment and accountability: the score informs PM reasoning but does not replace it.",
+        "Moderate adoption burden because submitters use a lightweight form while product owns synthesis.",
+        "Strong protection against loud-account dominance through independent-account counting, exception logging, and duplicate collapse.",
+        "Less automated than a pure scoring system, so it requires disciplined facilitation and hygiene checks."
+      ]
+    },
+    {
+      "adoption_cost": "High. Requires a standing cross-functional council, leadership availability for exceptions, and stronger operating discipline across functions.",
+      "description": "Blueprint: Cross-Functional Feedback Council with Exception Gate. Triggers: same material-intake triggers as option 1, plus mandatory council review for themes with high revenue pressure, strategic customer pressure, major workflow conflict, privacy sensitivity, or score-judgment divergence. Workflow: submitter files intake; product pre-scores and clusters; council reviews only themes above threshold or in conflict; PM proposes disposition; design/research challenges job clarity; sales/CS state account and revenue context; support states burden and duplicate patterns; engineering states feasibility; leadership approves or rejects exception overrides; secretary records decision and sends follow-up. Roles: PM remains decision owner for normal themes; council is advisory except for exception approvals; leadership owns overrides; operations or product ops owns agenda and log hygiene. Artifacts: all option 1 artifacts plus exception docket with override rationale, revenue-pressure claim, current-user evidence status, accountable executive, expiration date, and audit outcome. Metrics: option 1 metrics plus exception rate, exception aging, override-success review, council cycle time, and themes blocked for missing direct workflow evidence. Anti-gaming: any request using deal value, renewal timing, or named-account urgency must enter the exception docket; exception records expire unless evidence improves; council sees independent-account count beside raw volume; unsupported buyer claims cannot be converted into roadmap commitments without leadership-visible rationale. Inspection cadence: weekly intake triage, biweekly or monthly council, monthly exception aging review, quarterly council calibration, pre-roadmap exception audit. Rollout: start with only high-pressure themes such as audit export or advanced configuration conflicts; add normal themes only if PM-level triage cannot resolve them. Revision rules: reduce council scope if cycle time grows; tighten exception rules if overrides increase without stronger evidence; revise segment weighting after quarterly calibration.",
+      "name": "Cross-Functional Council and Exception Gate",
+      "option_id": "option_2",
+      "risks": [
+        "Can slow product decisions and create a new venue for lobbying.",
+        "Leadership exception authority may normalize overrides if not audited tightly.",
+        "Frontline teams may perceive the mechanism as bureaucratic if routine feedback waits for council review."
+      ],
+      "tradeoffs": [
+        "Strongest governance for revenue-pressure conflicts and strategic exceptions.",
+        "Higher adoption burden and slower cadence than PM-led triage.",
+        "Improves shared trust across sales, support, CS, product, design, research, and engineering.",
+        "Works best when exception volume is low and leadership will inspect override quality."
+      ]
+    },
+    {
+      "adoption_cost": "Medium-high. Requires configured scoring, dashboards, threshold maintenance, and data hygiene; meeting time may drop but calibration work rises.",
+      "description": "Blueprint: Score-Gated Theme Backlog with Automated Dashboard. Triggers: all material feedback enters a structured intake form; records missing job, segment, or visibility note are accepted but flagged incomplete; repeated signals are automatically matched to themes where possible. Workflow: submitter files intake; system calculates provisional score for source quality, segment fit, job clarity, independent-account frequency, strategy fit, urgency, revenue pressure, and confidence; product reviews dashboard weekly; themes crossing thresholds enter discovery, learn-more, defer, reject, or exception lane; PM must add rationale when overriding the suggested lane; follow-up messages are generated from decision-log fields and reviewed by the owner. Roles: product owns score calibration and final judgment; product ops or analytics owns dashboard quality; submitters own field accuracy; design/research and engineering review only themes that cross discovery or conflict thresholds; leadership reviews only score overrides involving strategic revenue pressure. Artifacts: structured intake database, theme register, scoring rubric, override log, decision log, follow-up queue, and metrics dashboard. Metrics: completeness by field, score distribution, override rate, independent-account breadth, clustered-account ratio, stale-theme age, follow-up latency, unsupported-sales-note rate, and reopened-without-trigger rate. Anti-gaming: account-level dedupe; required quote/workflow flag for source-quality credit; revenue pressure stored outside evidence score; anomalous submitter patterns reviewed monthly; score overrides require rationale. Inspection cadence: weekly dashboard review, monthly data-quality audit, quarterly scoring calibration, pre-roadmap override audit. Rollout: pilot with three themes, compare dashboard recommendations against PM judgment, then automate only stable fields. Revision rules: change thresholds when false positives, false negatives, field gaming, or excessive overrides appear across two review cycles.",
+      "name": "Score-Gated Dashboard Backlog",
+      "option_id": "option_3",
+      "risks": [
+        "The organization may treat the score as the decision, weakening PM judgment.",
+        "Submitters may optimize fields to raise scores rather than improve evidence quality.",
+        "False precision can hide ambiguity in jobs, strategy fit, or workflow conflict."
+      ],
+      "tradeoffs": [
+        "Fastest at scale once data quality is good.",
+        "Good metric visibility and repeatability, but higher risk of mechanistic prioritization.",
+        "Reduces meeting load for low-conflict items while increasing calibration and dashboard maintenance.",
+        "Less suitable as the first mechanism when materiality thresholds, segment weights, and decision rights are still unresolved."
+      ]
+    }
+  ],
+  "rationale": "Recommend option_1 because it best fits the stated need: recurring behavior change, durable product memory, evidence-quality visibility, and preserved PM judgment. It directly addresses the strongest evidence gaps without overbuilding governance or pretending a score can decide the roadmap. Option_2 is useful if revenue-pressure exceptions routinely overwhelm PM triage, but it is heavier. Option_3 is attractive later, after the team has stable fields, thresholds, and calibration data.",
+  "recommended_option_id": "option_1"
+}

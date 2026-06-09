@@ -1,0 +1,13 @@
+{
+  "completed_at": "2026-06-09T00:11:26.513684+00:00",
+  "created_at": "2026-06-09T00:05:21.382492+00:00",
+  "current_phase": 6,
+  "evidence_dir": "examples/product_feedback_triage/evidence",
+  "gate_pending": null,
+  "llm_runner": "codex-cli",
+  "problem_path": "examples/product_feedback_triage/problem.md",
+  "run_dir": "<external>/20260609-000445-problem",
+  "run_id": "20260609-000445-problem",
+  "status": "complete",
+  "updated_at": "2026-06-09T00:11:26.513759+00:00"
+}
